@@ -1495,14 +1495,16 @@ function renderProjects(){
   banner.style.display=drill?'flex':'none';
   banner.innerHTML=drill?'<span style="flex:1">'+drill.label+' · '+PROJECTS.filter(p=>matchesProjectList(p)&&drill.match(p)).length+' jobs <span style="color:var(--t3)">(before additional filters)</span></span><button class="btn btn-gh btn-sm" onclick="clearDashboardJobs()">Show all projects</button>':'';
 
-  const q=document.getElementById('s-proj').value.toLowerCase();
+  const q=document.getElementById('s-proj').value.trim().toLowerCase();
   const fEng=document.getElementById('f-eng').value;
   const fType=document.getElementById('f-type').value;
   const fVolt=document.getElementById('f-volt').value;
   const fStat=document.getElementById('f-stat').value;
   const fMs=document.getElementById('f-ms').value;
   let list=PROJECTS.filter(p=>{
-    if(!matchesProjectList(p))return false;
+    // A search from All Projects must span every project folder. Folder scope
+    // still applies when the search box is empty, preserving the normal views.
+    if(!q&&!matchesProjectList(p))return false;
     if(drill&&!drill.match(p))return false;
     if(fEng&&projectEngineerLabel(p.engineer)!==fEng)return false;
     if(fType&&p.type!==fType)return false;

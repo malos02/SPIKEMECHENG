@@ -1316,7 +1316,7 @@
   {
     "id": "SO111109",
     "name": "5KV LOAD BREAK SWITCH",
-    "engineer": "Erik Leal",
+    "engineer": "KAIYI SHI",
     "status": "In Progress",
     "ifa_due_date": "2026-06-19",
     "ifc_due_date": "2026-11-16",
@@ -1406,7 +1406,7 @@
   {
     "id": "SO111179",
     "name": "38KV SINGLE SWITCH 600A",
-    "engineer": "Erik Leal",
+    "engineer": "KAIYI SHI",
     "status": "In Progress",
     "ifa_due_date": "2026-07-14",
     "ifc_due_date": "2026-11-17",
@@ -1451,7 +1451,7 @@
   {
     "id": "SO111264",
     "name": "15kV Switchgear",
-    "engineer": "Erik Leal",
+    "engineer": "KAIYI SHI",
     "status": "In Progress",
     "ifa_due_date": "2026-08-21",
     "ifc_due_date": "2026-11-18",
@@ -3187,8 +3187,8 @@
   },
   {
     "id": "SO111937",
-    "name": "SO111937",
-    "engineer": "No Engineer Needed",
+    "name": "LV 1558",
+    "engineer": "Masoom Patel",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -3585,6 +3585,105 @@
     "id": "SO111990",
     "name": "CTB-5000-3P4W-N3R",
     "engineer": "Micaiah Williams",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112001",
+    "name": "SO112001",
+    "engineer": "Kevin Garcia",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112003",
+    "name": "SO112003",
+    "engineer": "Khai Hua",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112004",
+    "name": "SO112004",
+    "engineer": "Maria Parrie",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112005",
+    "name": "SO112005",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112006",
+    "name": "ABB- 15KV 600A 40KA FUSED LOAD BREAK SWITCH- FUSED",
+    "engineer": "Osvaldo Perez",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": ""
+  },
+  {
+    "id": "SO112007",
+    "name": "SO112007",
+    "engineer": "Khai Hua",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112008",
+    "name": "SO112008",
+    "engineer": "Maria Parrie",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112009",
+    "name": "SO112009",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112010",
+    "name": "SO112010",
+    "engineer": "Emilio Baez",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112011",
+    "name": "SO112011",
+    "engineer": "Caleb Essel",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112012",
+    "name": "SO112012",
+    "engineer": "Gustavo Avila",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,

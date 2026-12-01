@@ -18,6 +18,15 @@
     "notes": "CUSTOMER QUOTE SUBMITTED 4/23/26"
   },
   {
+    "id": "SO108681",
+    "name": "SO108681",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO108870",
     "name": "38kV 1200A_N1_4 SECTIONS",
     "engineer": "Edwin Ojeda",
@@ -187,6 +196,15 @@
     "ifa_due_date": "2025-10-08",
     "ifc_due_date": "2026-12-26",
     "notes": "sill waiting on customer approvals 11/9"
+  },
+  {
+    "id": "SO109892",
+    "name": "SO109892",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
   },
   {
     "id": "SO109924",
@@ -3620,7 +3638,7 @@
   {
     "id": "SO112005",
     "name": "SO112005",
-    "engineer": "Unassigned",
+    "engineer": "Mykel Corral",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -3684,6 +3702,51 @@
     "id": "SO112012",
     "name": "SO112012",
     "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112013",
+    "name": "SO112013",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112015",
+    "name": "SO112015",
+    "engineer": "Maria Parrie",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112016",
+    "name": "SO112016",
+    "engineer": "Edwin Ojeda",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112018",
+    "name": "SO112018",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112019",
+    "name": "SO112019",
+    "engineer": "Edwin Ojeda",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,

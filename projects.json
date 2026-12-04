@@ -36,6 +36,15 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO108831",
+    "name": "SO108831",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO108870",
     "name": "38kV 1200A_N1_4 SECTIONS",
     "engineer": "Edwin Ojeda",
@@ -1515,7 +1524,7 @@
     "id": "SO111288",
     "name": "SINGLE SECTION LBS 5KV 600A",
     "engineer": "KAIYI SHI",
-    "status": "In Progress",
+    "status": "Complete",
     "ifa_due_date": "2026-07-24",
     "ifc_due_date": "2026-09-14",
     "notes": ""
@@ -1753,6 +1762,15 @@
     "ifa_due_date": "2026-08-26",
     "ifc_due_date": "2026-11-04",
     "notes": "No customer feed back so continuing with IFC on 10/16/26"
+  },
+  {
+    "id": "SO111520",
+    "name": "Motor Control Centers",
+    "engineer": "Masoom Patel",
+    "status": "Complete",
+    "ifa_due_date": "2026-12-03",
+    "ifc_due_date": "2026-12-03",
+    "notes": "COPPER PARTS 2"
   },
   {
     "id": "SO111521",
@@ -3936,6 +3954,15 @@
     "id": "SO112037",
     "name": "SO112037",
     "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112039",
+    "name": "SO112039",
+    "engineer": "Caleb Essel",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,

@@ -4151,6 +4151,15 @@
   {
     "id": "SO112073",
     "name": "SO112073",
+    "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112074",
+    "name": "SO112074",
     "engineer": "Unassigned",
     "status": "In Progress",
     "ifa_due_date": null,
@@ -4160,6 +4169,15 @@
   {
     "id": "SO112075",
     "name": "SO112075",
+    "engineer": "Jordan Dunn",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112078",
+    "name": "SO112078",
     "engineer": "Unassigned",
     "status": "In Progress",
     "ifa_due_date": null,

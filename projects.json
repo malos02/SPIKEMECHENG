@@ -1788,7 +1788,7 @@
     "status": "In Progress",
     "ifa_due_date": "2026-10-01",
     "ifc_due_date": "2026-12-03",
-    "notes": "Reviewing where Mario left off. Planning to split panels on double feeders and add bracing to necessary lug term bus. No fabrication or assembly drawings have started."
+    "notes": "ALL SHEETMETAL PARTS HAVE BEEN REVISED/UPDATED AND DRAWINGS COMPLETED. STARTED MOVING ITEMS TO VAULT AND PMT STARTED. AWAITING GREEN LIGHT FROM CUSTOMER TO MODIFY LUG TERM TO ACCOMODATE COMPRESSION LUGS. THE 1200/2000A SECTIONS WON'T BE A BIG DEAL BUT THE 4000A WILL BE DUE TO NUMBER OF CABLES. IF EVERYTHING GOES AS PLANNED, I'M PLANNING FOR IDR ON 12/24 AND IFC RELEASE ON 12/15."
   },
   {
     "id": "SO111530",
@@ -3109,9 +3109,9 @@
     "name": "1558 SWITCHGEAR LV",
     "engineer": "Corey Kidd",
     "status": "In Progress",
-    "ifa_due_date": "2026-12-12",
+    "ifa_due_date": "2026-12-10",
     "ifc_due_date": "2027-01-21",
-    "notes": "Automatically added from Linear assignment sync."
+    "notes": "IFA SUBMITTED. REVIEWED WITH EE AND SENT CORRESPONDENCE TO BNB THAT THE MAIN SECTIONS NEEDED TO BE REVISE TO ACCOMODATE HRG UNITS SIMILAR TO 109196. SENT PHOTOS AND LAYOUTS TO THEM ON 12/12. HRG IS 480V UNIT USED ON 109779"
   },
   {
     "id": "SO111917",

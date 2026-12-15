@@ -1689,7 +1689,7 @@
     "status": "In Progress",
     "ifa_due_date": "2026-09-23",
     "ifc_due_date": "2026-11-23",
-    "notes": "Added from ProjectTasks Engineering schedule; engineer assignment not provided in this export."
+    "notes": "Update GA have been sent to Juan"
   },
   {
     "id": "SO111455",
@@ -3431,7 +3431,7 @@
   {
     "id": "SO111957",
     "name": "SO111957",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": "2027-01-23",
     "ifc_due_date": "2027-03-09",
@@ -3863,7 +3863,7 @@
   {
     "id": "SO112020",
     "name": "SO112020",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -3899,7 +3899,7 @@
   {
     "id": "SO112024",
     "name": "SO112024",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -3908,7 +3908,7 @@
   {
     "id": "SO112025",
     "name": "SO112025",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -3926,7 +3926,7 @@
   {
     "id": "SO112027",
     "name": "SO112027",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -4088,7 +4088,7 @@
   {
     "id": "SO112054",
     "name": "SO112054",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,

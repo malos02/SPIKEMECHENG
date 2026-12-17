@@ -1507,9 +1507,9 @@
     "name": "15kV Switchgear",
     "engineer": "KAIYI SHI",
     "status": "In Progress",
-    "ifa_due_date": "2026-08-21",
+    "ifa_due_date": "2026-12-31",
     "ifc_due_date": "2027-01-21",
-    "notes": "08/24~25 meeting and IFA revisions"
+    "notes": "12/11 meeting and IFA revisions\n08/24~25 meeting and IFA revisions\n"
   },
   {
     "id": "SO111268",

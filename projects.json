@@ -4410,6 +4410,42 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO112103",
+    "name": "SO112103",
+    "engineer": "Caleb Essel",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112105",
+    "name": "SO112105",
+    "engineer": "Khai Hua",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112106",
+    "name": "SO112106",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112107",
+    "name": "SO112107",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SP111725",
     "name": "MTS-MTSR-FN-1200-32  SWITCH",
     "engineer": "Masoom Patel",

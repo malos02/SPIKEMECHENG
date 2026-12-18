@@ -212,8 +212,8 @@
     "engineer": "Edwin Ojeda",
     "status": "In Progress",
     "ifa_due_date": "2025-10-08",
-    "ifc_due_date": "2027-01-27",
-    "notes": "Priscilla Gibson emailed the customer again to get a update"
+    "ifc_due_date": "2027-01-23",
+    "notes": "Priscilla Gibson emailed the customer again to get a update\nStill on hold12/17/2026"
   },
   {
     "id": "SO109892",
@@ -231,7 +231,7 @@
     "status": "In Progress",
     "ifa_due_date": "2026-01-17",
     "ifc_due_date": "2027-04-12",
-    "notes": ""
+    "notes": "on hold until 2028"
   },
   {
     "id": "SO109953",
@@ -1374,7 +1374,7 @@
     "status": "In Progress",
     "ifa_due_date": "2026-06-19",
     "ifc_due_date": "2027-01-20",
-    "notes": "Still out for approval 11/17/26"
+    "notes": "Still out for approval 12/18/26"
   },
   {
     "id": "SO111112",
@@ -1464,7 +1464,7 @@
     "status": "In Progress",
     "ifa_due_date": "2026-07-14",
     "ifc_due_date": "2027-01-08",
-    "notes": "Still waiting for approval 11/17/26"
+    "notes": "Still waiting for approval 12/18/26"
   },
   {
     "id": "SO111211",
@@ -1507,7 +1507,7 @@
     "name": "15kV Switchgear",
     "engineer": "KAIYI SHI",
     "status": "In Progress",
-    "ifa_due_date": "2026-08-21",
+    "ifa_due_date": "2026-12-31",
     "ifc_due_date": "2027-01-21",
     "notes": "12/11 meeting and IFA revisions\n08/24~25 meeting and IFA revisions\n"
   },
@@ -2332,7 +2332,7 @@
   },
   {
     "id": "SO111768",
-    "name": "38KV SWITCH LINE UP",
+    "name": "ABB 38KV SWITCH LINE UP",
     "engineer": "Edwin Ojeda",
     "status": "In Progress",
     "ifa_due_date": "2026-12-19",
@@ -4160,7 +4160,7 @@
   {
     "id": "SO112068",
     "name": "SO112068",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -4430,7 +4430,7 @@
   {
     "id": "SO112106",
     "name": "SO112106",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -4439,7 +4439,7 @@
   {
     "id": "SO112107",
     "name": "SO112107",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -4457,7 +4457,7 @@
   {
     "id": "SO112110",
     "name": "SO112110",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -4466,7 +4466,7 @@
   {
     "id": "SO112111",
     "name": "SO112111",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -4475,7 +4475,7 @@
   {
     "id": "SO112112",
     "name": "SO112112",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
@@ -4484,7 +4484,16 @@
   {
     "id": "SO112113",
     "name": "SO112113",
-    "engineer": "Unassigned",
+    "engineer": "No Engineer Needed",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112117",
+    "name": "SO112117",
+    "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,

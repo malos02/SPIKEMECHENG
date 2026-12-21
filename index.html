@@ -770,7 +770,6 @@ const EMBEDDED_SALES = ["Chance Arriaga","Chance Arriaga ","Chase Satterwhite","
 const BUILTIN_ENGINEERS = [
   {id:'UA', name:'Unassigned',       color:'#94a3b8', bg:'rgba(148,163,184,.15)', role:'Unassigned', _builtin:true},
   {id:'NE', name:'No Engineer Needed',color:'#64748b', bg:'rgba(100,116,139,.15)', role:'No Engineering Required', _builtin:true},
-  {id:'BH', name:'Bryan Haro',       color:'#29ABE2', bg:'rgba(41,171,226,.15)', role:'Engineer', _builtin:true},
   {id:'EO', name:'Edwin Ojeda',      color:'#22d47a', bg:'rgba(34,212,122,.15)', role:'Engineer', _builtin:true},
   {id:'MG', name:'Mario Galdamez',   color:'#f5a623', bg:'rgba(245,166,35,.15)', role:'Engineer', _builtin:true},
   {id:'CK', name:'Corey Kidd',       color:'#f55353', bg:'rgba(245,83,83,.15)',  role:'Engineer', _builtin:true},
@@ -2412,7 +2411,13 @@ function openEditModal(id){
   document.getElementById('project-save-btn').textContent='Update Project';
   document.getElementById('f-id').value=p.id;
   document.getElementById('f-name').value=p.name;
-  document.getElementById('f-engineer').value=p.engineer;
+  const engineerSelect=document.getElementById('f-engineer');
+  if(p.engineer&&!Array.from(engineerSelect.options).some(option=>option.value===p.engineer)){
+    const currentAssignment=new Option(p.engineer+' (current assignment)',p.engineer);
+    currentAssignment.disabled=true;
+    engineerSelect.add(currentAssignment);
+  }
+  engineerSelect.value=p.engineer;
   document.getElementById('f-type-m').value=p.type;
   document.getElementById('f-voltage').value=p.voltage;
   document.getElementById('f-start').value=p.start||'';

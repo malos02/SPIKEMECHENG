@@ -2668,9 +2668,9 @@
     "name": "38KV SWITCH LINE UP",
     "engineer": "Masoom Patel",
     "status": "In Progress",
-    "ifa_due_date": "2027-01-07",
+    "ifa_due_date": "2027-01-05",
     "ifc_due_date": "2027-02-20",
-    "notes": "Automatically added from Linear assignment sync."
+    "notes": "Line up one due 12/29. Lineup Two- 01/05/27.(we get one line and BOM today 12/27/26)"
   },
   {
     "id": "SO111831",

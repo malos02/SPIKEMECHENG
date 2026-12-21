@@ -396,7 +396,7 @@ tr:hover td{background:rgba(255,255,255,.018)}
       <select class="fsel" id="f-type" onchange="renderProjects()"><option value="">All Types</option><option>Switch</option><option>Switchboard</option><option>Switchrack</option><option>Switchgear</option><option>MCC</option><option>Transformer</option><option>Panel</option><option>Bus Duct</option><option>Load Center</option></select>
       <select class="fsel" id="f-volt" onchange="renderProjects()"><option value="">All Voltages</option><option>15kV</option><option>38kV</option><option>Medium Voltage</option><option>Low Voltage</option></select>
       <select class="fsel" id="f-stat" onchange="renderProjects()"><option value="">All Statuses</option><option>In Progress</option><option>Complete</option><option>On Hold</option></select>
-      <select class="fsel" id="f-ms" onchange="renderProjects()"><option value="">All Milestones</option><option value="design_done">Design Done</option><option value="ifa_pending">IFA Pending</option><option value="ifa_done">IFA Done</option><option value="adj_done">Customer Approval Done</option><option value="ifc_done">IFC Done</option><option value="idr_pending">IDR Pending</option><option value="idr_done">IDR Done</option><option value="mechanical_pending">Mechanical Complete Pending</option><option value="mechanical_done">Mechanical Complete Done</option><option value="live">Live on Floor</option><option value="shipped">Project Shipped</option></select>
+      <select class="fsel" id="f-ms" onchange="renderProjects()"><option value="">All Milestones</option><option value="design_done">Design Done</option><option value="ifa_pending">IFA Pending</option><option value="ifa_done">IFA Done</option><option value="adj_done">Customer Approval Done</option><option value="ifc_done">IFC Done</option><option value="idr_pending">IDR Pending</option><option value="idr_done">IDR Done</option><option value="mechanical_pending">Mechanical Complete Pending</option><option value="mechanical_done">Mechanical Complete Done</option><option value="vault">Released in Vault</option><option value="shipped">Project Shipped</option></select>
     </div>
       <div class="tw"><table><thead><tr><th class="sortable" id="th-id" onclick="setSort('id')">ID</th><th class="sortable" id="th-name" onclick="setSort('name')">Project Name</th><th class="sortable" id="th-engineer" onclick="setSort('engineer')">Engineer</th><th class="sortable" id="th-type" onclick="setSort('type')">Type</th><th class="sortable" id="th-voltage" onclick="setSort('voltage')">Voltage</th><th class="sortable" id="th-pm" onclick="setSort('pm')">PM</th><th class="sortable" id="th-sales" onclick="setSort('sales')">Sales</th><th class="sortable" id="th-start" onclick="setSort('start')">Start</th><th class="sortable" id="th-end" onclick="setSort('end')">Target</th><th class="sortable" id="th-ifaDue" onclick="setSort('ifaDue')">IFA Due</th><th class="sortable" id="th-ifcDue" onclick="setSort('ifcDue')">IFC Due</th><th class="sortable" id="th-milestones" onclick="setSort('milestones')">Milestones</th><th class="sortable" id="th-progress" onclick="setSort('progress')">Progress</th><th class="sortable" id="th-status" onclick="setSort('status')">Status</th><th>Notes</th><th class="actions-col">Actions</th></tr></thead><tbody id="proj-table"></tbody></table></div>
   </div>
@@ -444,7 +444,7 @@ tr:hover td{background:rgba(255,255,255,.018)}
       <span class="cal-leg-item"><span class="cal-leg-dot" style="background:var(--pu)"></span>IFC Started</span>
       <span class="cal-leg-item"><span class="cal-leg-dot" style="background:var(--am)"></span>IDR Review</span>
       <span class="cal-leg-item"><span class="cal-leg-dot" style="background:#38bdf8"></span>Mechanical Complete</span>
-      <span class="cal-leg-item"><span class="cal-leg-dot" style="background:var(--gr)"></span>Live on Floor</span>
+      <span class="cal-leg-item"><span class="cal-leg-dot" style="background:var(--gr)"></span>Released in Vault</span>
       <span class="cal-leg-item"><span class="cal-leg-dot" style="background:var(--co)"></span>Shipped</span>
     </div>
     <div class="cal-grid" id="cal-grid"></div>
@@ -580,11 +580,11 @@ tr:hover td{background:rgba(255,255,255,.018)}
           <span class="ms-prog-label" id="mpl-mechanical">Mechanical Complete</span>
           <input type="date" class="ms-date-inp" id="md-mechanical" onchange="syncMilestoneCheck('mechanical')">
         </div>
-        <!-- Live on Floor -->
-        <div class="ms-prog-row" id="mpr-live">
-          <input type="checkbox" class="ms-cb" id="mc-live" onchange="toggleMilestone('live',this)">
-          <span class="ms-prog-label" id="mpl-live">Live on Floor</span>
-          <input type="date" class="ms-date-inp" id="md-live" onchange="syncMilestoneCheck('live')">
+        <!-- Released in Vault -->
+        <div class="ms-prog-row" id="mpr-vault">
+          <input type="checkbox" class="ms-cb" id="mc-vault" onchange="toggleMilestone('vault',this)">
+          <span class="ms-prog-label" id="mpl-vault">Released in Vault</span>
+          <input type="date" class="ms-date-inp" id="md-vault" onchange="syncMilestoneCheck('vault')">
         </div>
         <!-- Project Shipped (ifc_shipped maps to ms.shipped) -->
         <div class="ms-prog-row" id="mpr-shipped" style="border-bottom:none">
@@ -879,13 +879,13 @@ let TRANSFER_HISTORY = {}; // keyed by proj_id → [{from, to, date}]
 let DRILL_DATA = {}; // populated by renderKPI — backs the click-to-drill-down on KPI cards
 
 // ── Helpers ───────────────────────────────────────────────────────────────
-function msPct(ms){const k=['design','ifa','ifc','adj','idr','mechanical','live'];return Math.round(k.filter(x=>ms[x]).length/k.length*100)}
+function msPct(ms){const k=['design','ifa','ifc','adj','idr','mechanical','vault'];return Math.round(k.filter(x=>ms[x]).length/k.length*100)}
 function getEng(name){return ENGINEERS.find(e=>e.name===name)||{color:'#29ABE2',bg:'rgba(41,171,226,.15)',id:'??'}}
 function vcls(v){return v==='15kV'?'v15':v==='38kV'?'v38':v==='Medium Voltage'?'vmv':'vlv'}
 function vshort(v){return v==='15kV'?'15kV':v==='38kV'?'38kV':v==='Medium Voltage'?'MV':'LV'}
 function spill(s){return s==='Complete'?'<span class="pill pg">Complete</span>':s==='On Hold'?'<span class="pill pa">On Hold</span>':'<span class="pill pb">In Progress</span>'}
 function msBadges(ms,msDates){
-  const map={design:'Design',ifa:'IFA',adj:'Customer Approval',ifc:'IFC Started',idr:'IDR Review',mechanical:'Mechanical Complete',live:'Live on Floor'};
+  const map={design:'Design',ifa:'IFA',adj:'Customer Approval',ifc:'IFC Started',idr:'IDR Review',mechanical:'Mechanical Complete',vault:'Released in Vault'};
   return Object.entries(map).map(([k,label])=>{
     let tip=label;
     if(ms[k]){
@@ -1005,19 +1005,29 @@ function cloneEmbeddedProjects(){
   const deletedIds=new Set(deleted);
   return EMBEDDED_PROJECTS.filter(p=>!deletedIds.has(p.id)).map(normalizeMechanicalMilestone);
 }
-const MECHANICAL_META_PREFIX='__SPIKE_MECHANICAL_COMPLETE__=';
+const MILESTONE_META_PREFIXES = {
+  mechanical: '__SPIKE_MECHANICAL_COMPLETE__=',
+  vault: '__SPIKE_RELEASED_IN_VAULT__='
+};
 function decodeProjectDescription(value){
-  const raw=String(value||'');
-  const marker=/(?:\r?\n)?__SPIKE_MECHANICAL_COMPLETE__=(\d{4}-\d{2}-\d{2}|1)/;
-  const match=raw.match(marker);
-  return {desc:raw.replace(marker,'').trim(),mechanical:!!match,mechanicalDate:match&&match[1]!=='1'?match[1]:''};
+  let desc=String(value||'');
+  const meta={};
+  for(const [key,prefix] of Object.entries(MILESTONE_META_PREFIXES)){
+    const marker=new RegExp('(?:\\r?\\n)?'+prefix+'(\\d{4}-\\d{2}-\\d{2}|1)(?=\\r?\\n|$)','g');
+    const match=marker.exec(desc);
+    meta[key]=!!match;
+    meta[key+'Date']=match&&match[1]!=='1'?match[1]:'';
+    desc=desc.replace(marker,'');
+  }
+  return {...meta,desc:desc.trim()};
 }
 function encodeProjectDescription(p){
-  const marker=/(?:\r?\n)?__SPIKE_MECHANICAL_COMPLETE__=(\d{4}-\d{2}-\d{2}|1)/g;
-  const base=String(p.desc||'').replace(marker,'').trim();
-  if(!(p.ms?.mechanical||p.msDates?.mechanical))return base;
-  const value=p.msDates?.mechanical||'1';
-  return `${base}${base?'\n':''}${MECHANICAL_META_PREFIX}${value}`;
+  const {desc}=decodeProjectDescription(p.desc);
+  const lines=[desc];
+  for(const [key,prefix] of Object.entries(MILESTONE_META_PREFIXES)){
+    if(p.ms?.[key]||p.msDates?.[key])lines.push(prefix+(p.msDates?.[key]||'1'));
+  }
+  return lines.filter(Boolean).join('\n');
 }
 function projectToDbRow(p){
   return {
@@ -1151,7 +1161,7 @@ async function loadFromDB(){
     const meta=decodeProjectDescription(r.description);
     const legacyMechanical=!!r.ms_live&&!meta.mechanical;
     const mechanical=meta.mechanical||legacyMechanical;
-    const mechanicalDate=meta.mechanicalDate||r.ms_live_date||'';
+    const mechanicalDate=meta.mechanicalDate||(legacyMechanical?r.ms_live_date:'')||'';
     return {
     id:r.proj_id,name:r.name,desc:meta.desc,
     engineer:r.engineer,type:r.type,voltage:r.voltage,
@@ -1159,8 +1169,8 @@ async function loadFromDB(){
     start:r.start_date,end:r.end_date,
     ifaDue:r.ifa_due_date||null,ifcDue:r.ifc_due_date||null,
     notes:r.notes||'',
-    ms:{design:r.ms_design||false,ifa:r.ms_ifa||false,ifc:r.ms_ifc||false,adj:r.ms_adj||false,idr:r.ms_idr||false,mechanical,live:legacyMechanical?false:r.ms_live||false,shipped:r.ms_shipped||false},
-    msDates:{design:r.ms_design_date||'',ifa:r.ms_ifa_date||'',ifc:r.ms_ifc_date||'',adj:r.ms_adj_date||'',idr:r.ms_idr_date||'',mechanical:mechanicalDate,live:legacyMechanical?'':r.ms_live_date||'',shipped:r.ms_shipped_date||''},
+    ms:{design:r.ms_design||false,ifa:r.ms_ifa||false,ifc:r.ms_ifc||false,adj:r.ms_adj||false,idr:r.ms_idr||false,mechanical,vault:meta.vault,live:legacyMechanical?false:r.ms_live||false,shipped:r.ms_shipped||false},
+    msDates:{design:r.ms_design_date||'',ifa:r.ms_ifa_date||'',ifc:r.ms_ifc_date||'',adj:r.ms_adj_date||'',idr:r.ms_idr_date||'',mechanical:mechanicalDate,vault:meta.vaultDate,live:legacyMechanical?'':r.ms_live_date||'',shipped:r.ms_shipped_date||''},
     _dbid:r.id
   };}).filter(p=>p.id&&p.id!==BASELINE_MARKER_NAME);
 
@@ -1171,7 +1181,7 @@ async function loadFromDB(){
     if(legacyRows.length){
       const results=await Promise.all(legacyRows.map(r=>{
         const meta=decodeProjectDescription(r.description);
-        const description=encodeProjectDescription({desc:meta.desc,ms:{mechanical:true},msDates:{mechanical:r.ms_live_date||''}});
+        const description=encodeProjectDescription({desc:meta.desc,ms:{mechanical:true,vault:meta.vault},msDates:{mechanical:r.ms_live_date||'',vault:meta.vaultDate}});
         return sb.from('projects').update({description,ms_live:false,ms_live_date:null,status:r.status==='Complete'?'In Progress':r.status}).eq('id',r.id);
       }));
       const failed=results.filter(x=>x.error);
@@ -1437,7 +1447,7 @@ function renderDashboard(){
       let va, vb;
       if(c==='progress'){va=msPct(a.ms);vb=msPct(b.ms);}
       else if(c==='status'){va=STATUS_ORDER[a.status]??99;vb=STATUS_ORDER[b.status]??99;}
-      else if(c==='milestones'){va=Object.values(a.ms).filter(Boolean).length;vb=Object.values(b.ms).filter(Boolean).length;}
+      else if(c==='milestones'){va=MS_KEYS.filter(key=>a.ms[key]).length;vb=MS_KEYS.filter(key=>b.ms[key]).length;}
       else if(c==='pm'){va=(a.pm||'').toLowerCase();vb=(b.pm||'').toLowerCase();}
       else {va=(a[c]||'').toString().toLowerCase();vb=(b[c]||'').toString().toLowerCase();}
       if(va<vb)return -1*d;
@@ -1519,7 +1529,7 @@ function renderProjects(){
     if(fMs==='idr_done'&&!p.ms.idr)return false;
     if(fMs==='mechanical_pending'&&(p.ms.mechanical||p.status==='Complete'))return false;
     if(fMs==='mechanical_done'&&!p.ms.mechanical)return false;
-    if(fMs==='live'&&!p.ms.live)return false;
+    if(fMs==='vault'&&!p.ms.vault)return false;
     if(fMs==='shipped'&&!p.ms.shipped)return false;
     if(q&&!p.name.toLowerCase().includes(q)&&!p.id.toLowerCase().includes(q)&&!projectEngineerLabel(p.engineer).toLowerCase().includes(q))return false;
     return true;
@@ -1538,7 +1548,7 @@ function renderProjects(){
       let va, vb;
       if(c==='progress'){va=msPct(a.ms);vb=msPct(b.ms);}
       else if(c==='status'){va=STATUS_ORDER[a.status]??9;vb=STATUS_ORDER[b.status]??9;}
-      else if(c==='milestones'){va=Object.values(a.ms).filter(Boolean).length;vb=Object.values(b.ms).filter(Boolean).length;}
+      else if(c==='milestones'){va=MS_KEYS.filter(key=>a.ms[key]).length;vb=MS_KEYS.filter(key=>b.ms[key]).length;}
       else {va=(a[c]||'').toString().toLowerCase();vb=(b[c]||'').toString().toLowerCase();}
       if(va<vb)return -1*d;
       if(va>vb)return 1*d;
@@ -1594,8 +1604,8 @@ function renderGantt(){
     const pct=msPct(p.ms);
     const bc=p.engineer==='BNB Team'?'rgba(169,109,247,.25)':pct===100?'rgba(34,212,122,.2)':pct>=50?'rgba(41,171,226,.2)':'rgba(245,166,35,.18)';
     const tc=p.engineer==='BNB Team'?'#a96df7':pct===100?'#22d47a':pct>=50?'#29ABE2':'#f5a623';
-    const msDots=[{k:'design',pos:.15,done:p.ms.design},{k:'ifa',pos:.35,done:p.ms.ifa},{k:'ifc',pos:.6,done:p.ms.ifc},{k:'live',pos:.95,done:p.ms.live}];
-    const dots=msDots.filter(m=>m.done).map(m=>{const mlp=sp+(ep-sp)*m.pos;return`<div class="g-dot" style="left:${mlp}%;background:#22d47a" title="${m.k} complete"></div>`;}).join('');
+    const msDots=[{k:'design',pos:.15,done:p.ms.design},{k:'ifa',pos:.35,done:p.ms.ifa},{k:'ifc',pos:.6,done:p.ms.ifc},{k:'vault',pos:.95,done:p.ms.vault}];
+    const dots=msDots.filter(m=>m.done).map(m=>{const mlp=sp+(ep-sp)*m.pos;return`<div class="g-dot" style="left:${mlp}%;background:#22d47a" title="${MS_LABELS[m.k]} complete"></div>`;}).join('');
     // IFA due marker
     let ifaMark='';
     if(p.ifaDue&&!p.ms.ifa){
@@ -1698,7 +1708,7 @@ function buildMsCalEvents(projs){
     {k:'ifc',label:'IFC Started',color:'#a96df7'},
     {k:'idr',label:'IDR Review',color:'#f5a623'},
     {k:'mechanical',label:'Mechanical Complete',color:'#38bdf8'},
-    {k:'live',label:'Live on Floor',color:'#22d47a'},
+    {k:'vault',label:'Released in Vault',color:'#22d47a'},
     {k:'shipped',label:'Shipped',color:'#f97244'},
   ];
   projs.forEach(p=>{
@@ -1718,7 +1728,7 @@ function renderCalendar(){
   const cnt=projs.filter(p=>{if(!p.start||!p.end)return false;const s=new Date(p.start+'T00:00'),e=new Date(p.end+'T00:00');return s<=mEnd&&e>=mStart;}).length;
   document.getElementById('cal-title').textContent=MONTH_NAMES[calMonth]+' '+calYear;
   if(calMsMode){
-    const msCount=projs.reduce((a,p)=>{const d=p.msDates||{};return a+Object.values(d).filter(v=>v&&v.slice(0,7)===`${calYear}-${String(calMonth+1).padStart(2,'0')}`).length;},0);
+    const msCount=projs.reduce((a,p)=>{const d=p.msDates||{};return a+MS_KEYS.map(key=>d[key]).filter(v=>v&&v.slice(0,7)===`${calYear}-${String(calMonth+1).padStart(2,'0')}`).length;},0);
     document.getElementById('cal-subtitle').textContent=`${msCount} milestone${msCount!==1?'s':''} completed this month`;
   } else {
     const mm=String(calMonth+1).padStart(2,'0');
@@ -1988,7 +1998,7 @@ function renderKPI(){
   destroyChart('cThroughput');
   charts.cThroughput=new Chart(document.getElementById('cThroughput'),{type:'bar',data:{labels:nonBnb.map(e=>e.name.split(' ')[0]),datasets:[{data:nonBnb.map(e=>PROJECTS.filter(p=>p.engineer===e.name&&p.status==='Complete').length),backgroundColor:nonBnb.map(e=>e.color+'33'),borderColor:nonBnb.map(e=>e.color),borderWidth:1.5,borderRadius:2,borderSkipped:false}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{ticks:{color:'#444',font:{size:9}},grid:{color:'rgba(255,255,255,.04)'},beginAtZero:true},x:{ticks:{color:'#444',font:{size:9}},grid:{display:false}}}}});
   const active=PROJECTS.filter(p=>p.status!=='Complete');
-  const msKeys=['design','ifa','ifc','adj','idr','mechanical','live'],msLabels=['Design','IFA','IFC','ADJ','IDR','Mechanical','Live'];
+  const msKeys=['design','ifa','ifc','adj','idr','mechanical','vault'],msLabels=['Design','IFA','IFC','ADJ','IDR','Mechanical','Released in Vault'];
   const msVals=active.length?msKeys.map(k=>Math.round(active.filter(p=>p.ms[k]).length/active.length*100)):msKeys.map(()=>0);
   const msColors=['#29ABE2','#14c4b2','#a96df7','#f5a623','#f97244','#38bdf8','#22d47a'];
   destroyChart('cMsHealth');
@@ -2410,8 +2420,6 @@ function openEditModal(id){
   document.getElementById('f-ifa-due').value=p.ifaDue||'';
   document.getElementById('f-ifc-due').value=p.ifcDue||'';
   document.getElementById('f-notes').value=p.notes||'';
-  const msc={design:'mc-design',ifa:'mc-ifa',ifc:'mc-ifc',adj:'mc-adj',idr:'mc-idr',mechanical:'mc-mechanical',live:'mc-live'};
-  Object.entries(msc).forEach(([k,elid])=>{const el=document.getElementById(elid);const inp=el;inp.checked=p.ms[k];});
   loadMilestones(p.ms, p.msDates||{});
   applyNoEngineerMilestones();
   // Render transfer history
@@ -2484,7 +2492,7 @@ function renderTransferHistory(projId){
   }).join('');
 }
 // ── Milestone Progression ─────────────────────────────────────────────────
-const MS_KEYS=['design','ifa','adj','ifc','idr','mechanical','live','shipped'];
+const MS_KEYS=['design','ifa','adj','ifc','idr','mechanical','vault','shipped'];
 function localMilestoneDate(){
   const d=new Date();
   return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -2558,7 +2566,7 @@ function getMilestones(){
   const completed=completeIfcForMechanical(completeNoEngineerMilestones({engineer:document.getElementById('f-engineer').value,ms,msDates}));
   return {ms:completed.ms,msDates:completed.msDates};
 }
-const MS_LABELS={design:'Design',ifa:'IFA',adj:'Customer Approval',ifc:'IFC Started',idr:'IDR Review',mechanical:'Mechanical Complete',live:'Live on Floor',shipped:'Project Shipped'};
+const MS_LABELS={design:'Design',ifa:'IFA',adj:'Customer Approval',ifc:'IFC Started',idr:'IDR Review',mechanical:'Mechanical Complete',vault:'Released in Vault',shipped:'Project Shipped'};
 function updateHistoryLog(){
   const ownerEl=document.getElementById('hist-ownership');
   const msEl=document.getElementById('hist-milestones');
@@ -2621,6 +2629,10 @@ async function loadMilestoneDateHistory(projId){
 
 const NO_ENGINEER_NEEDED='No Engineer Needed';
 function isNoEngineerNeeded(value){return String(value||'').toLowerCase().replace(/[^a-z]/g,'').includes('noengineerneeded');}
+function statusAfterVaultChange(project, vault){
+  if(vault!==!!project?.ms?.vault)return vault?'Complete':'In Progress';
+  return project?.status||'In Progress';
+}
 async function saveNoEngineerNeededAssignment(){
   const existing=PROJECTS.find(p=>p.id===editingId);
   if(!existing){alert('Open an existing project before assigning No Engineer Needed.');return;}
@@ -2628,9 +2640,11 @@ async function saveNoEngineerNeededAssignment(){
   if(saveBtn){saveBtn.disabled=true;saveBtn.textContent='Saving assignment…';}
   try{
     if(sb){
-      const milestoneValues=getMilestones();
+      const {ms,msDates}=getMilestones();
+      const status=statusAfterVaultChange(existing,ms.vault);
+      const milestoneValues={ms:{...existing.ms,...ms},msDates:{...existing.msDates,...msDates},status};
       const milestoneRow=projectToDbRow({...existing,...milestoneValues});
-      const assignmentUpdate={engineer:NO_ENGINEER_NEEDED,description:milestoneRow.description,milestone_changed_by:IS_PM?'PM':IS_ENGINEER?'Engineer':'Admin'};
+      const assignmentUpdate={engineer:NO_ENGINEER_NEEDED,status,description:milestoneRow.description,milestone_changed_by:IS_PM?'PM':IS_ENGINEER?'Engineer':'Admin'};
       Object.keys(milestoneRow).filter(key=>key.startsWith('ms_')).forEach(key=>{assignmentUpdate[key]=milestoneRow[key];});
       let query=sb.from('projects').update(assignmentUpdate);
       query=existing._dbid?query.eq('id',existing._dbid):query.eq('proj_id',editingId);
@@ -2676,13 +2690,14 @@ async function saveProject(){
   if(!name||!engineer||!type||!voltage){alert('Please fill in Name, Engineer, Type and Voltage');return;}
   const {ms, msDates}=getMilestones();
   const existingProject=editingId?PROJECTS.find(p=>p.id===editingId):null;
-  const proj={id:document.getElementById('f-id').value||'P-'+Date.now(),name,desc:existingProject?.desc||'',engineer,type,voltage,pm:document.getElementById('f-pm').value||'TBD',sales:document.getElementById('f-sales').value||'TBD',status:ms.live?'Complete':'In Progress',start:document.getElementById('f-start').value||null,end:document.getElementById('f-end').value||null,ifaDue:document.getElementById('f-ifa-due').value||null,ifcDue:document.getElementById('f-ifc-due').value||null,notes:document.getElementById('f-notes').value||'',ms,msDates};
+  const status=statusAfterVaultChange(existingProject,ms.vault);
+  const proj={id:document.getElementById('f-id').value||'P-'+Date.now(),name,desc:existingProject?.desc||'',engineer,type,voltage,pm:document.getElementById('f-pm').value||'TBD',sales:document.getElementById('f-sales').value||'TBD',status,start:document.getElementById('f-start').value||null,end:document.getElementById('f-end').value||null,ifaDue:document.getElementById('f-ifa-due').value||null,ifcDue:document.getElementById('f-ifc-due').value||null,notes:document.getElementById('f-notes').value||'',ms:{...existingProject?.ms,...ms},msDates:{...existingProject?.msDates,...msDates}};
   const saveBtn=document.getElementById('project-save-btn');
   const idleLabel=editingId?'Update Project':'Save Project';
   if(saveBtn){saveBtn.disabled=true;saveBtn.textContent='Saving to Shared Live…';}
   try{
     if(sb){
-      const dbRow={proj_id:proj.id,name:proj.name,description:encodeProjectDescription(proj),engineer:proj.engineer,type:proj.type,voltage:proj.voltage,pm:proj.pm,sales:proj.sales,status:proj.status,start_date:proj.start||null,end_date:proj.end||null,ifa_due_date:proj.ifaDue||null,ifc_due_date:proj.ifcDue||null,notes:proj.notes||'',ms_design:proj.ms.design,ms_ifa:proj.ms.ifa,ms_ifc:proj.ms.ifc,ms_adj:proj.ms.adj,ms_idr:proj.ms.idr,ms_live:proj.ms.live,ms_shipped:proj.ms.shipped||false,ms_design_date:msDates.design||null,ms_ifa_date:msDates.ifa||null,ms_ifc_date:msDates.ifc||null,ms_adj_date:msDates.adj||null,ms_idr_date:msDates.idr||null,ms_live_date:msDates.live||null,ms_shipped_date:msDates.shipped||null};
+      const dbRow=projectToDbRow(proj);
       dbRow.milestone_changed_by=IS_PM?'PM':IS_ENGINEER?'Engineer':'Admin';
       let savedRows=[],error=null;
       if(editingId){
@@ -2935,7 +2950,7 @@ async function applyScheduleImport(){
         id:j.id,name:j.name,desc:'',engineer:'Unassigned',type:j.type,voltage:j.voltage,pm:j.pm,sales:j.sales,
         status:'In Progress',start:j.start,end:j.target,ifaDue:j.ifaDue,ifcDue:j.ifcDue,
         notes:'Added from imported Engineering schedule; engineer assignment not provided by schedule export.',
-        ms:{design:false,ifa:false,ifc:false,adj:false,idr:false,mechanical:false,live:false,shipped:false},msDates:{}
+        ms:{design:false,ifa:false,ifc:false,adj:false,idr:false,mechanical:false,vault:false,shipped:false},msDates:{}
       });
       const {error:insertError}=await sb.from('projects').insert([row]);
       if(insertError){
@@ -2968,8 +2983,8 @@ async function applyScheduleImport(){
 
 // ── Export ────────────────────────────────────────────────────────────────
 function exportCSV(){
-  const h=['ID','Project Name','Engineer','Type','Voltage','PM','Sales','Status','Start','End','IFA Due','Notes','Progress%','Design','IFA','IFC','ADJ','IDR','Mechanical Complete','Live'];
-  const rows=PROJECTS.map(p=>[p.id,`"${p.name}"`,p.engineer,p.type,p.voltage,p.pm,p.sales,p.status,p.start||'',p.end||'',p.ifaDue||'',`"${(p.notes||'').replace(/"/g,'""')}"`,msPct(p.ms),+p.ms.design,+p.ms.ifa,+p.ms.ifc,+p.ms.adj,+p.ms.idr,+p.ms.mechanical,+p.ms.live]);
+  const h=['ID','Project Name','Engineer','Type','Voltage','PM','Sales','Status','Start','End','IFA Due','Notes','Progress%','Design','IFA','IFC','ADJ','IDR','Mechanical Complete','Released in Vault'];
+  const rows=PROJECTS.map(p=>[p.id,`"${p.name}"`,p.engineer,p.type,p.voltage,p.pm,p.sales,p.status,p.start||'',p.end||'',p.ifaDue||'',`"${(p.notes||'').replace(/"/g,'""')}"`,msPct(p.ms),+p.ms.design,+p.ms.ifa,+p.ms.ifc,+p.ms.adj,+p.ms.idr,+p.ms.mechanical,+(p.ms.vault||false)]);
   const csv=[h,...rows].map(r=>r.join(',')).join('\n');
   const a=document.createElement('a');a.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv);a.download='spike-projects-'+new Date().toISOString().split('T')[0]+'.csv';a.click();
 }

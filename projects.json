@@ -4563,6 +4563,15 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO112129",
+    "name": "Broken Arrow",
+    "engineer": "KAIYI SHI",
+    "status": "In Progress",
+    "ifa_due_date": "2027-01-10",
+    "ifc_due_date": null,
+    "notes": ""
+  },
+  {
     "id": "SP111725",
     "name": "MTS-MTSR-FN-1200-32  SWITCH",
     "engineer": "Masoom Patel",

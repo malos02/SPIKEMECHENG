@@ -40,8 +40,8 @@
     "name": "SO108831",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-02-25",
+    "ifc_due_date": "2026-03-03",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -67,8 +67,8 @@
     "name": "38KV_2000A_METALCALD_N3R_4 SECTION",
     "engineer": "Masoom Patel",
     "status": "Complete",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-03-18",
+    "ifc_due_date": "2026-03-24",
     "notes": "38KV_2000A_METALCALD_N3R_4 SECTION"
   },
   {
@@ -108,6 +108,15 @@
     "notes": "LS/SOCOMEC AUTOMATIC TRANSFER BREAKER SYSTEM, 120/208V, 3PH-4W."
   },
   {
+    "id": "SO109104",
+    "name": "SO109104",
+    "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": "2025-04-09",
+    "ifc_due_date": "2026-11-18",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO109144",
     "name": "15kV 1200A N3R Utility Line up",
     "engineer": "Edwin Ojeda",
@@ -133,6 +142,15 @@
     "ifa_due_date": null,
     "ifc_due_date": null,
     "notes": ""
+  },
+  {
+    "id": "SO109316",
+    "name": "SO109316",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": "2026-05-27",
+    "ifc_due_date": "2026-06-02",
+    "notes": "Automatically added from Linear assignment sync."
   },
   {
     "id": "SO109557",
@@ -238,8 +256,8 @@
     "name": "15KV METAL ENCLOSED SWGR",
     "engineer": "Erik Leal",
     "status": "Complete",
-    "ifa_due_date": "2025-10-15",
-    "ifc_due_date": "2026-05-07",
+    "ifa_due_date": "2026-09-17",
+    "ifc_due_date": "2026-09-23",
     "notes": "Making small adjustments. \n\nProduction kickoff has been made. Files not released. still have customer changes as of 5-8-26\n\nIDR has been completed. Second IDR Made. Have to complete LV Panel. Parts released"
   },
   {
@@ -490,8 +508,8 @@
     "name": "38kV 2000A 7 section Nema1",
     "engineer": "Edwin Ojeda",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2025-12-22",
+    "ifc_due_date": "2025-12-27",
     "notes": "Multiple people are working on this (Mohan, Harsh, Logesh) IFC DUE 4/20/26"
   },
   {
@@ -646,6 +664,15 @@
     "ifa_due_date": null,
     "ifc_due_date": null,
     "notes": "2500A BOTTOM ENCLOSED BREAKER "
+  },
+  {
+    "id": "SO110598",
+    "name": "SO110598",
+    "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": "2026-02-02",
+    "ifc_due_date": "2026-02-04",
+    "notes": "Automatically added from Linear assignment sync."
   },
   {
     "id": "SO110599",
@@ -1692,6 +1719,15 @@
     "notes": "Update GA have been sent to Juan"
   },
   {
+    "id": "SO111453",
+    "name": "SO111453",
+    "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111455",
     "name": "3 SINGLE LBS 38KV RBA FUSED",
     "engineer": "Tanner Phillips",
@@ -1908,6 +1944,15 @@
     "notes": "Order change. we receive BOM and one line Thursday 11/05/2026. We need more time to complete IFA. "
   },
   {
+    "id": "SO111601",
+    "name": "SO111601",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": "2026-08-19",
+    "ifc_due_date": "2026-08-21",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111602",
     "name": "B3R-S-T-6-P-20-K6-3P+G-PD BD BUS GUTTER",
     "engineer": "Micaiah Williams",
@@ -1915,6 +1960,24 @@
     "ifa_due_date": null,
     "ifc_due_date": null,
     "notes": "Direct to IFC, working on release as of 8/24."
+  },
+  {
+    "id": "SO111609",
+    "name": "SO111609",
+    "engineer": "Jordan Dunn",
+    "status": "In Progress",
+    "ifa_due_date": "2026-08-20",
+    "ifc_due_date": "2026-08-22",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111610",
+    "name": "SO111610",
+    "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": "2026-08-20",
+    "ifc_due_date": "2026-08-22",
+    "notes": "Automatically added from Linear assignment sync."
   },
   {
     "id": "SO111611",
@@ -1926,12 +1989,30 @@
     "notes": "IFA drawings submitted 8/28."
   },
   {
+    "id": "SO111616",
+    "name": "SO111616",
+    "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": "2026-08-25",
+    "ifc_due_date": "2026-08-27",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111618",
     "name": "SO111618",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111623",
+    "name": "SO111623",
+    "engineer": "Kevin Garcia",
+    "status": "In Progress",
+    "ifa_due_date": "2026-08-24",
+    "ifc_due_date": "2026-08-26",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -1944,6 +2025,24 @@
     "notes": ""
   },
   {
+    "id": "SO111629",
+    "name": "SO111629",
+    "engineer": "Jordan Dunn",
+    "status": "In Progress",
+    "ifa_due_date": "2026-08-24",
+    "ifc_due_date": "2026-08-26",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111632",
+    "name": "SO111632",
+    "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": "2026-10-05",
+    "ifc_due_date": "2026-10-12",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111640",
     "name": "BOLTSWITCH 2000A",
     "engineer": "Masoom Patel",
@@ -1951,6 +2050,24 @@
     "ifa_due_date": null,
     "ifc_due_date": null,
     "notes": "NEMA 3R BOLTSWITCH IFC SUBMITTED "
+  },
+  {
+    "id": "SO111649",
+    "name": "SO111649",
+    "engineer": "Kevin Garcia",
+    "status": "In Progress",
+    "ifa_due_date": "2026-08-29",
+    "ifc_due_date": "2026-09-01",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111660",
+    "name": "SO111660",
+    "engineer": "Emilio Baez",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
   },
   {
     "id": "SO111665",
@@ -1993,8 +2110,8 @@
     "name": "CTB-2000-N3R-3P4W",
     "engineer": "KAIYI SHI",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-02",
+    "ifc_due_date": "2026-09-04",
     "notes": ""
   },
   {
@@ -2002,8 +2119,8 @@
     "name": "B-3R-S-T-10-A-30-K10-3NG-PD,BD",
     "engineer": "Micaiah Williams",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-03",
+    "ifc_due_date": "2026-09-05",
     "notes": "10/20/2026 - Customer requesting full rework of job to meet their criteria."
   },
   {
@@ -2070,12 +2187,21 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO111714",
+    "name": "SO111714",
+    "engineer": "Kevin Garcia",
+    "status": "In Progress",
+    "ifa_due_date": "2026-09-10",
+    "ifc_due_date": "2026-09-12",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111716",
     "name": "SO111716",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-10",
+    "ifc_due_date": "2026-09-12",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2097,12 +2223,30 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO111719",
+    "name": "SO111719",
+    "engineer": "Maria Parrie",
+    "status": "In Progress",
+    "ifa_due_date": "2026-09-10",
+    "ifc_due_date": "2026-09-12",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111721",
+    "name": "SO111721",
+    "engineer": "Khai Hua",
+    "status": "In Progress",
+    "ifa_due_date": "2026-09-10",
+    "ifc_due_date": "2026-09-12",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111723",
     "name": "SO111723",
     "engineer": "Emilio Baez",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-11",
+    "ifc_due_date": "2026-09-14",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2218,8 +2362,8 @@
     "name": "mts",
     "engineer": "Mykel Corral",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-14",
+    "ifc_due_date": "2026-09-16",
     "notes": "rev C- 10/12/26"
   },
   {
@@ -2241,12 +2385,39 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO111748",
+    "name": "SO111748",
+    "engineer": "Jordan Dunn",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111749",
     "name": "SO111749",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
     "ifa_due_date": null,
     "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111750",
+    "name": "SO111750",
+    "engineer": "Khai Hua",
+    "status": "In Progress",
+    "ifa_due_date": "2026-09-15",
+    "ifc_due_date": "2026-09-17",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111751",
+    "name": "SO111751",
+    "engineer": "Emilio Baez",
+    "status": "In Progress",
+    "ifa_due_date": "2026-09-15",
+    "ifc_due_date": "2026-09-17",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2376,6 +2547,24 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO111770",
+    "name": "SO111770",
+    "engineer": "Jordan Dunn",
+    "status": "In Progress",
+    "ifa_due_date": null,
+    "ifc_due_date": null,
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111773",
+    "name": "SO111773",
+    "engineer": "Khai Hua",
+    "status": "In Progress",
+    "ifa_due_date": "2026-09-21",
+    "ifc_due_date": "2026-09-23",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111774",
     "name": "SO111774",
     "engineer": "Mykel Corral",
@@ -2416,8 +2605,8 @@
     "name": "SQD SWBD",
     "engineer": "Corey Kidd",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-25",
+    "ifc_due_date": "2026-09-30",
     "notes": "in and out. no mechanical needed"
   },
   {
@@ -2434,8 +2623,8 @@
     "name": "SO111787",
     "engineer": "Gustavo Avila",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-03",
+    "ifc_due_date": "2026-10-10",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2461,8 +2650,8 @@
     "name": "SO111792",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-25",
+    "ifc_due_date": "2026-09-28",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2533,8 +2722,8 @@
     "name": "SO111802",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-25",
+    "ifc_due_date": "2026-09-28",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2542,8 +2731,8 @@
     "name": "mts",
     "engineer": "Mykel Corral",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-25",
+    "ifc_due_date": "2026-09-28",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2551,8 +2740,8 @@
     "name": "SO111804",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-09-28",
+    "ifc_due_date": "2026-09-30",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2655,6 +2844,15 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO111818",
+    "name": "SO111818",
+    "engineer": "Jordan Dunn",
+    "status": "In Progress",
+    "ifa_due_date": "2026-09-30",
+    "ifc_due_date": "2026-10-02",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111819",
     "name": "SQD SWBD 2000A",
     "engineer": "David Zepeda",
@@ -2731,8 +2929,8 @@
     "name": "ENCLOSED BREAKER",
     "engineer": "Masoom Patel",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-02",
+    "ifc_due_date": "2026-10-05",
     "notes": "waiting for customer 12/21 "
   },
   {
@@ -2790,6 +2988,51 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO111847",
+    "name": "SO111847",
+    "engineer": "Kevin Garcia",
+    "status": "In Progress",
+    "ifa_due_date": "2026-10-19",
+    "ifc_due_date": "2026-10-26",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111851",
+    "name": "SO111851",
+    "engineer": "Maria Parrie",
+    "status": "In Progress",
+    "ifa_due_date": "2026-10-12",
+    "ifc_due_date": "2026-10-14",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111857",
+    "name": "SO111857",
+    "engineer": "Kevin Garcia",
+    "status": "In Progress",
+    "ifa_due_date": "2026-10-12",
+    "ifc_due_date": "2026-10-14",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111860",
+    "name": "SO111860",
+    "engineer": "Maria Parrie",
+    "status": "In Progress",
+    "ifa_due_date": "2026-10-13",
+    "ifc_due_date": "2026-10-15",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO111862",
+    "name": "SO111862",
+    "engineer": "Gustavo Avila",
+    "status": "In Progress",
+    "ifa_due_date": "2026-10-14",
+    "ifc_due_date": "2026-10-16",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO111864",
     "name": "SO111864",
     "engineer": "No Engineer Needed",
@@ -2812,8 +3055,8 @@
     "name": "SO111869",
     "engineer": "Maria Parrie",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-16",
+    "ifc_due_date": "2026-10-19",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2848,8 +3091,8 @@
     "name": "SO111874",
     "engineer": "Jordan Dunn",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-16",
+    "ifc_due_date": "2026-10-19",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2857,8 +3100,8 @@
     "name": "SO111876",
     "engineer": "Emilio Baez",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-27",
+    "ifc_due_date": "2026-11-03",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2911,8 +3154,8 @@
     "name": "SO111883",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-16",
+    "ifc_due_date": "2026-10-19",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2920,8 +3163,8 @@
     "name": "SO111885",
     "engineer": "Emilio Baez",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-19",
+    "ifc_due_date": "2026-10-21",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -2983,8 +3226,8 @@
     "name": "SO111893",
     "engineer": "Kevin Garcia",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-20",
+    "ifc_due_date": "2026-10-22",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3082,8 +3325,8 @@
     "name": "SO111905",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-24",
+    "ifc_due_date": "2026-10-29",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3091,8 +3334,8 @@
     "name": "SO111907",
     "engineer": "Maria Parrie",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-23",
+    "ifc_due_date": "2026-10-26",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3100,8 +3343,8 @@
     "name": "SO111908",
     "engineer": "Masoom Patel",
     "status": "In Progress",
-    "ifa_due_date": "2026-10-30",
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-23",
+    "ifc_due_date": "2026-10-26",
     "notes": "2500ABB ECB WITH CAMLOCK ,\napproved 11/02/2026"
   },
   {
@@ -3109,8 +3352,8 @@
     "name": "SO111909",
     "engineer": "Khai Hua",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-26",
+    "ifc_due_date": "2026-10-28",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3118,8 +3361,8 @@
     "name": "SO111910",
     "engineer": "Maria Parrie",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-26",
+    "ifc_due_date": "2026-10-28",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3127,8 +3370,8 @@
     "name": "SO111911",
     "engineer": "Khai Hua",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-26",
+    "ifc_due_date": "2026-10-28",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3154,8 +3397,8 @@
     "name": "SO111915",
     "engineer": "Gustavo Avila",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-27",
+    "ifc_due_date": "2026-10-29",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3181,8 +3424,8 @@
     "name": "MTS-MTSRN-NF-600-36-65-SER",
     "engineer": "Mykel Corral",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-28",
+    "ifc_due_date": "2026-10-30",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3217,8 +3460,8 @@
     "name": "SO111922",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-28",
+    "ifc_due_date": "2026-10-30",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3226,8 +3469,8 @@
     "name": "SO111923",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-28",
+    "ifc_due_date": "2026-10-30",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3253,8 +3496,8 @@
     "name": "SO111926",
     "engineer": "Maria Parrie",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-09",
+    "ifc_due_date": "2026-11-16",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3262,8 +3505,8 @@
     "name": "CTB-1600-3P3W-N3R",
     "engineer": "Micaiah Williams",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-10-29",
+    "ifc_due_date": "2026-10-31",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3406,8 +3649,8 @@
     "name": "SO111946",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-06",
+    "ifc_due_date": "2026-11-09",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3514,7 +3757,7 @@
     "name": "SO111962",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
+    "ifa_due_date": "2026-11-12",
     "ifc_due_date": null,
     "notes": "Automatically added from Linear assignment sync."
   },
@@ -3703,8 +3946,8 @@
     "name": "SO111984",
     "engineer": "Maria Parrie",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-18",
+    "ifc_due_date": "2026-11-20",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3739,8 +3982,8 @@
     "name": "CTB-5000-3P4W-N3R",
     "engineer": "Micaiah Williams",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-30",
+    "ifc_due_date": "2027-01-02",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3793,8 +4036,8 @@
     "name": "SO112004",
     "engineer": "Maria Parrie",
     "status": "In Progress",
-    "ifa_due_date": "2026-11-23",
-    "ifc_due_date": "2026-11-25",
+    "ifa_due_date": "2026-11-28",
+    "ifc_due_date": "2026-12-01",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3865,8 +4108,8 @@
     "name": "SO112012",
     "engineer": "Gustavo Avila",
     "status": "In Progress",
-    "ifa_due_date": "2026-12-07",
-    "ifc_due_date": "2026-12-14",
+    "ifa_due_date": "2026-11-30",
+    "ifc_due_date": "2026-12-07",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3892,8 +4135,8 @@
     "name": "SO112015",
     "engineer": "Maria Parrie",
     "status": "In Progress",
-    "ifa_due_date": "2026-11-30",
-    "ifc_due_date": "2026-12-02",
+    "ifa_due_date": "2026-12-02",
+    "ifc_due_date": "2026-12-04",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3919,8 +4162,8 @@
     "name": "SO112018",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-03",
+    "ifc_due_date": "2026-12-05",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3964,8 +4207,8 @@
     "name": "SO112023",
     "engineer": "Khai Hua",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-03",
+    "ifc_due_date": "2026-12-05",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3973,8 +4216,8 @@
     "name": "SO112024",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-30",
+    "ifc_due_date": "2026-12-02",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3982,8 +4225,8 @@
     "name": "SO112025",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-30",
+    "ifc_due_date": "2026-12-02",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -3991,8 +4234,8 @@
     "name": "SO112026",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-30",
+    "ifc_due_date": "2026-12-02",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4000,8 +4243,8 @@
     "name": "SO112027",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-30",
+    "ifc_due_date": "2026-12-02",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4009,8 +4252,8 @@
     "name": "SO112028",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-30",
+    "ifc_due_date": "2026-12-02",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4018,8 +4261,8 @@
     "name": "SO112029",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-30",
+    "ifc_due_date": "2026-12-02",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4027,8 +4270,8 @@
     "name": "SO112030",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-11-30",
+    "ifc_due_date": "2026-12-02",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4297,8 +4540,8 @@
     "name": "SO112078",
     "engineer": "Maria Parrie",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-09",
+    "ifc_due_date": "2026-12-11",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4477,8 +4720,8 @@
     "name": "SO112101",
     "engineer": "No Engineer Needed",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-22",
+    "ifc_due_date": "2026-12-26",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4653,12 +4896,21 @@
     "notes": "Automatically added from Linear assignment sync."
   },
   {
+    "id": "SO112124",
+    "name": "SO112124",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": "2027-01-05",
+    "ifc_due_date": "2027-01-12",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
     "id": "SO112125",
     "name": "SO112125",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-22",
+    "ifc_due_date": "2026-12-26",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4666,8 +4918,8 @@
     "name": "SO112126",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-22",
+    "ifc_due_date": "2026-12-26",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4684,8 +4936,8 @@
     "name": "SO112128",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-22",
+    "ifc_due_date": "2026-12-26",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4693,8 +4945,8 @@
     "name": "Broken Arrow",
     "engineer": "KAIYI SHI",
     "status": "In Progress",
-    "ifa_due_date": "2027-01-10",
-    "ifc_due_date": null,
+    "ifa_due_date": "2027-01-08",
+    "ifc_due_date": "2027-01-15",
     "notes": ""
   },
   {
@@ -4711,8 +4963,8 @@
     "name": "SO112131",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2027-01-06",
+    "ifc_due_date": "2027-01-13",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4720,8 +4972,8 @@
     "name": "SO112132",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-23",
+    "ifc_due_date": "2026-12-28",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4729,8 +4981,8 @@
     "name": "SO112133",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2027-03-24",
+    "ifc_due_date": "2027-05-07",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4738,8 +4990,8 @@
     "name": "SO112135",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2027-01-02",
+    "ifc_due_date": "2027-01-19",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4747,8 +4999,8 @@
     "name": "SO112136",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2027-01-02",
+    "ifc_due_date": "2027-01-19",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4756,8 +5008,8 @@
     "name": "SO112137",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2027-01-02",
+    "ifc_due_date": "2027-01-19",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
@@ -4765,8 +5017,17 @@
     "name": "SO112138",
     "engineer": "Unassigned",
     "status": "In Progress",
-    "ifa_due_date": null,
-    "ifc_due_date": null,
+    "ifa_due_date": "2026-12-31",
+    "ifc_due_date": "2027-01-16",
+    "notes": "Automatically added from Linear assignment sync."
+  },
+  {
+    "id": "SO112139",
+    "name": "SO112139",
+    "engineer": "Unassigned",
+    "status": "In Progress",
+    "ifa_due_date": "2026-12-29",
+    "ifc_due_date": "2026-12-31",
     "notes": "Automatically added from Linear assignment sync."
   },
   {
